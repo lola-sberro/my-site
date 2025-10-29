@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/cards.css");
+@import url("components/container.css");
+
+:root{
+  --primary: #ff8a00;
+  --primary-strong: #ff7a00;
+  --accent: #ffcc00;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --bg: #fffaf3;
+  --white: #ffffff;
+}
+
+*{ box-sizing: border-box; }
+
+html, body{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+h1, h2, h3{
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+a{ text-decoration: none; color: inherit; }
+
+img{ max-width: 100%; display: block; }
+
+.section-title{
+  text-align: center;
+  margin: 48px 0 24px;
+  position: relative;
+}
+
+.section-title::after{
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin: 12px auto 0;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: 999px;
+}
+
+.typeform-embed{
+  background: #fff;
+  border-radius: 16px;
+  padding: 0;           
+  overflow: hidden;     
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.footer{
+  background: #1a1a1a;
+  color: #f5f5f5;
+  margin-top: 56px;
+  padding: 24px 0;
+}
+
+.footer-inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-brand{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-link{
+  color: #f5f5f5;
+  opacity: 0.9;
+}
+
+.footer-link:hover{
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.feature-image{
+  margin: 120px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.feature-image img{
+  width: min(1100px, 92%);
+  height: clamp(48vh, 62vh, 72vh);
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 16px 36px rgba(0,0,0,0.12);
+  border: 1px solid rgba(255, 138, 0, 0.12);
+}

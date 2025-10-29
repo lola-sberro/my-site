@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NovaTrip — 4 façons de voyager</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <header class="banner"
+  style="
+    background-image:
+      linear-gradient(-225deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 60%),
+      url('images/ma-banniere.jpg'); 
+  ">
+  <div class="container">
+    <h1>Des voyages qui vous ressemblent</h1>
+    <h2>Choisissez parmi 4 expériences : mer, culture, montagne ou sport.</h2>
+    <a href="#destinations" class="btn btn-primary">Découvrir les destinations</a>
+  </div>
+</header>
+
+  <main>
+    <section id="destinations" class="container">
+      <h2 class="section-title">Nos 4 destinations</h2>
+
+      <div class="cards">
+        <article class="card">
+          <img src="images/mer.jpg" alt="Plage dorée au bord d'une mer turquoise" />
+          <div class="card-body">
+            <h3>Mer</h3>
+            <p>Farniente, snorkeling et couchers de soleil flamboyants.</p>
+            <a href="#typeform" class="btn btn-primary btn-block">Je veux la mer</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/culture.jpg" alt="Ville historique avec musées et architecture" />
+          <div class="card-body">
+            <h3>Culture</h3>
+            <p>Musées, gastronomie, quartiers vivants et rencontres locales.</p>
+            <a href="#typeform" class="btn btn-primary btn-block">Je veux la culture</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/montagne.jpg" alt="Chaîne de montagnes au lever du soleil" />
+          <div class="card-body">
+            <h3>Montagne</h3>
+            <p>Ski, raquettes, randonnées, lacs d’altitude et nuits sous les étoiles.</p>
+            <a href="#typeform" class="btn btn-primary btn-block">Je veux la montagne</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/sport.jpg" alt="Groupe faisant du VTT sur sentier" />
+          <div class="card-body">
+            <h3>Sport</h3>
+            <p>Adrénaline, défis et aventures actives en plein air.</p>
+            <a href="#typeform" class="btn btn-primary btn-block">Je veux le sport</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-image" aria-label="Interlude visuelle">
+  <img src="images/interlude.jpg" alt="Aperçu inspirant de voyage" loading="lazy" />
+    </section>
+
+    <section id="typeform" class="container">
+  <h2 class="section-title">Dites-nous ce que vous aimez</h2>
+  <div class="typeform-embed typeform-embed--compact">
+    <iframe
+      src="https://form.typeform.com/to/ER3yHCoH"
+      title="Questionnaire NovaTrip"
+      style="width:100%;height:600px;border:0;"
+      allow="camera; microphone; autoplay; encrypted-media; geolocation; clipboard-read; clipboard-write;"
+      loading="lazy"
+    ></iframe>
+  </div>
+</section>
+
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/avatar.png" class="avatar avatar-sm" alt="Logo NovaTrip" />
+        <span>© 2025 NovaTrip</span>
+      </div>
+      <a class="footer-link" href="#destinations">Revenir en haut</a>
+    </div>
+  </footer>
+
+</body>
+</html>

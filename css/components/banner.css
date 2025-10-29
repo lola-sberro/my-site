@@ -1,0 +1,22 @@
+.banner{
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  padding: 150px 0;     
+
+.banner .container{
+  max-width: 900px;
+}
+
+.banner h1{
+  font-size: clamp(32px, 5vw, 56px);
+  line-height: 1.1;
+}
+
+.banner h2{
+  font-weight: 300;
+  font-size: clamp(18px, 2.5vw, 26px);
+  opacity: 0.9;
+  margin-bottom: 24px;
+}

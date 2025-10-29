@@ -1,0 +1,8 @@
+.container{
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+@media (min-width: 1200px){
+  .container{ width: 1100px; }
+}
